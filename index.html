@@ -1115,7 +1115,7 @@ code { font-family: var(--font-mono); }
         <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('acoes')">📈 Ações B3<span class="nav-badge" id="nb-acoes">11</span></a>
         <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('fiis')">🏢 FIIs<span class="nav-badge" id="nb-fiis">8</span></a>
         <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('tesouro')">🏛️ Tesouro<span class="nav-badge" id="nb-tesouro">18</span></a>
-        <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('cdb')">🏦 CDB / CDI<span class="nav-badge" id="nb-cdb">13</span></a>
+        <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('cdb')">🏦 CDB / CDI<span class="nav-badge" id="nb-cdb">15</span></a>
         <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('cripto')">₿ Cripto<span class="nav-badge" id="nb-cripto">4</span></a>
         <a href="#inv-tabelas" class="nav-item" onclick="setTabInv('todos')">🗂️ Todos</a>
       </nav>
@@ -1131,9 +1131,9 @@ code { font-family: var(--font-mono); }
 
       <div class="sidebar-footer">
         <div>📁 <strong id="sidebarSource">armazenamento local</strong></div>
-        <div style="margin-top:4px;color:#10b981;" id="sidebarTimestamp">✓ Atualizado: 21:53:45</div>
+        <div style="margin-top:4px;color:#10b981;" id="sidebarTimestamp">✓ Atualizado: 22:09:01</div>
         <div id="backupStatus" style="margin-top:6px;font-size:10px;color:var(--muted);">✓ backup (download): hoje 16:08</div>
-        <div id="appVersionTag" style="margin-top:6px;font-size:10px;color:var(--muted);">versão 2026.12.22 • alt 21/12 21:53</div>
+        <div id="appVersionTag" style="margin-top:6px;font-size:10px;color:var(--muted);">versão 2026.12.22b • alt 21/12 22:08</div>
       </div>
     </aside>
 
@@ -1168,36 +1168,36 @@ code { font-family: var(--font-mono); }
         <section class="kpi-grid" id="inv-kpis">
           <div class="kpi-card patrimonio">
             <div class="kpi-label">Patrimônio Total<span class="badge badge-gold">100%</span></div>
-            <div class="kpi-val" id="kpi-total">R$ 149.631,70</div>
+            <div class="kpi-val" id="kpi-total">R$ 169.330,31</div>
             <div class="kpi-sub">Carteira ativa consolidada</div>
           </div>
           <div class="kpi-card cdb">
-            <div class="kpi-label">CDB / CDI<span class="badge badge-cyan" id="kpi-perc-cdb">44,9%</span></div>
-            <div class="kpi-val" id="kpi-cdb">R$ 67.121,96</div>
-            <div class="kpi-sub" id="kpi-sub-cdb">13 aplicações</div>
+            <div class="kpi-label">CDB / CDI<span class="badge badge-cyan" id="kpi-perc-cdb">51,3%</span></div>
+            <div class="kpi-val" id="kpi-cdb">R$ 86.820,57</div>
+            <div class="kpi-sub" id="kpi-sub-cdb">15 aplicações</div>
           </div>
           <div class="kpi-card cripto">
-            <div class="kpi-label">Criptomoedas<span class="badge badge-orange" id="kpi-perc-cripto">17,3%</span></div>
+            <div class="kpi-label">Criptomoedas<span class="badge badge-orange" id="kpi-perc-cripto">15,3%</span></div>
             <div class="kpi-val" id="kpi-cripto">R$ 25.933,66</div>
             <div class="kpi-sub">BTC, ETH, DAI, ADA</div>
           </div>
           <div class="kpi-card tesouro">
-            <div class="kpi-label">Tesouro Direto<span class="badge badge-green" id="kpi-perc-tesouro">18,9%</span></div>
+            <div class="kpi-label">Tesouro Direto<span class="badge badge-green" id="kpi-perc-tesouro">16,7%</span></div>
             <div class="kpi-val" id="kpi-tesouro">R$ 28.224,43</div>
             <div class="kpi-sub">Selic, IPCA+, Educa+, Prefixado</div>
           </div>
           <div class="kpi-card acoes">
-            <div class="kpi-label">Ações B3<span class="badge badge-gold" id="kpi-perc-acoes">9,9%</span></div>
+            <div class="kpi-label">Ações B3<span class="badge badge-gold" id="kpi-perc-acoes">8,8%</span></div>
             <div class="kpi-val" id="kpi-acoes">R$ 14.836,11</div>
             <div class="kpi-sub" id="kpi-sub-acoes">11 empresas</div>
           </div>
           <div class="kpi-card fiis">
-            <div class="kpi-label">FIIs<span class="badge badge-purple" id="kpi-perc-fiis">7,8%</span></div>
+            <div class="kpi-label">FIIs<span class="badge badge-purple" id="kpi-perc-fiis">6,9%</span></div>
             <div class="kpi-val" id="kpi-fiis">R$ 11.712,17</div>
             <div class="kpi-sub" id="kpi-sub-fiis">8 fundos</div>
           </div>
           <div class="kpi-card outros">
-            <div class="kpi-label">Fundos &amp; Poupança<span class="badge" style="background:rgba(59,130,246,0.16);color:#60a5fa;" id="kpi-perc-outros">1,2%</span></div>
+            <div class="kpi-label">Fundos &amp; Poupança<span class="badge" style="background:rgba(59,130,246,0.16);color:#60a5fa;" id="kpi-perc-outros">1,1%</span></div>
             <div class="kpi-val" id="kpi-outros">R$ 1.803,37</div>
             <div class="kpi-sub">Fundos e Poupança Bradesco</div>
           </div>
@@ -1212,19 +1212,19 @@ code { font-family: var(--font-mono); }
           <div class="charts-grid">
             <div class="chart-card">
               <div class="chart-header"><div class="chart-title">🍩 Alocação % por Classe</div><div class="chart-badge">Gráfico 1</div></div>
-              <div class="chart-wrapper"><canvas id="chartInvestimentosPerc" width="330" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 300px;"></canvas></div>
+              <div class="chart-wrapper"><canvas id="chartInvestimentosPerc" width="504" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 458px;"></canvas></div>
             </div>
             <div class="chart-card">
               <div class="chart-header"><div class="chart-title">🥧 Ações — Exposição por Ativo</div><div class="chart-badge">Gráfico 2</div></div>
-              <div class="chart-wrapper"><canvas id="chartAcoes" width="330" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 300px;"></canvas></div>
+              <div class="chart-wrapper"><canvas id="chartAcoes" width="504" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 458px;"></canvas></div>
             </div>
             <div class="chart-card">
               <div class="chart-header"><div class="chart-title">📊 Valor (R$) por Classe</div><div class="chart-badge">Gráfico 3</div></div>
-              <div class="chart-wrapper"><canvas id="chartInvestimentosReais" width="330" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 300px;"></canvas></div>
+              <div class="chart-wrapper"><canvas id="chartInvestimentosReais" width="504" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 458px;"></canvas></div>
             </div>
             <div class="chart-card">
               <div class="chart-header"><div class="chart-title">🏭 Setores das Ações</div><div class="chart-badge">Gráfico 4</div></div>
-              <div class="chart-wrapper"><canvas id="chartSetores" width="330" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 300px;"></canvas></div>
+              <div class="chart-wrapper"><canvas id="chartSetores" width="504" height="297" style="display: block; box-sizing: border-box; height: 270px; width: 458px;"></canvas></div>
             </div>
           </div>
         </section>
@@ -1264,319 +1264,331 @@ code { font-family: var(--font-mono); }
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB</td><td style="color:var(--muted);font-size:11px;">PICPAY</td>
               <td class="text-right money-highlight">R$ 31.093,71</td>
-              <td class="text-right"><span class="badge badge-cyan">20,78%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">18,36%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('criptomoedas', 3)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('criptomoedas', 3)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Cripto</span></td>
               <td><span class="ticker-pill">BTC</span></td><td style="color:var(--muted);font-size:11px;">BLUEWALLET</td>
               <td class="text-right money-highlight">R$ 12.978,28</td>
-              <td class="text-right"><span class="badge badge-orange">8,67%</span></td>
+              <td class="text-right"><span class="badge badge-orange">7,66%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 15)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 15)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Prefixado 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/01/2027</td>
               <td class="text-right money-highlight">R$ 11.901,61</td>
-              <td class="text-right"><span class="badge badge-green">7,95%</span></td>
+              <td class="text-right"><span class="badge badge-green">7,03%</span></td>
+            </tr><tr>
+              <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 13)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 13)" title="Excluir Ativo">🗑️</button></td>
+              <td><span class="pill pill-muted">CDB / CDI</span></td>
+              <td>CDB Mercado Livre</td><td style="color:var(--muted);font-size:11px;">Mercado Pago</td>
+              <td class="text-right money-highlight">R$ 10.000,00</td>
+              <td class="text-right"><span class="badge badge-cyan">5,91%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 5)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 5)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB Liq Diaria</td><td style="color:var(--muted);font-size:11px;">PagBank</td>
               <td class="text-right money-highlight">R$ 9.557,52</td>
-              <td class="text-right"><span class="badge badge-cyan">6,39%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">5,64%</span></td>
+            </tr><tr>
+              <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 3)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 3)" title="Excluir Ativo">🗑️</button></td>
+              <td><span class="pill pill-muted">CDB / CDI</span></td>
+              <td>Cofrinho da Virada</td><td style="color:var(--muted);font-size:11px;">Mercado Pago</td>
+              <td class="text-right money-highlight">R$ 7.703,67</td>
+              <td class="text-right"><span class="badge badge-cyan">4,55%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('criptomoedas', 1)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('criptomoedas', 1)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Cripto</span></td>
               <td><span class="ticker-pill">BTC</span></td><td style="color:var(--muted);font-size:11px;">99Pay</td>
               <td class="text-right money-highlight">R$ 7.168,65</td>
-              <td class="text-right"><span class="badge badge-orange">4,79%</span></td>
+              <td class="text-right"><span class="badge badge-orange">4,23%</span></td>
+            </tr><tr>
+              <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 14)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 14)" title="Excluir Ativo">🗑️</button></td>
+              <td><span class="pill pill-muted">CDB / CDI</span></td>
+              <td>LCI Inter</td><td style="color:var(--muted);font-size:11px;">Sofisa</td>
+              <td class="text-right money-highlight">R$ 7.000,00</td>
+              <td class="text-right"><span class="badge badge-cyan">4,13%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 10)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 10)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB C6 Pos-fixado Liq. Diaria</td><td style="color:var(--muted);font-size:11px;">C6</td>
               <td class="text-right money-highlight">R$ 6.057,96</td>
-              <td class="text-right"><span class="badge badge-cyan">4,05%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">3,58%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 9)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 9)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB Liq Diaria</td><td style="color:var(--muted);font-size:11px;">Sofisa</td>
               <td class="text-right money-highlight">R$ 5.792,99</td>
-              <td class="text-right"><span class="badge badge-cyan">3,87%</span></td>
-            </tr><tr>
-              <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 3)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 3)" title="Excluir Ativo">🗑️</button></td>
-              <td><span class="pill pill-muted">CDB / CDI</span></td>
-              <td>Cofrinho da Virada</td><td style="color:var(--muted);font-size:11px;">Mercado Pago</td>
-              <td class="text-right money-highlight">R$ 5.005,06</td>
-              <td class="text-right"><span class="badge badge-cyan">3,34%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">3,42%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('criptomoedas', 2)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('criptomoedas', 2)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Cripto</span></td>
               <td><span class="ticker-pill">BTC</span></td><td style="color:var(--muted);font-size:11px;">COINBASE</td>
               <td class="text-right money-highlight">R$ 4.905,35</td>
-              <td class="text-right"><span class="badge badge-orange">3,28%</span></td>
+              <td class="text-right"><span class="badge badge-orange">2,90%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB</td><td style="color:var(--muted);font-size:11px;">ITAU</td>
               <td class="text-right money-highlight">R$ 4.781,00</td>
-              <td class="text-right"><span class="badge badge-cyan">3,20%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">2,82%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 3)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 3)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">XPML11</span> FII · 34 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 3.664,86</td>
-              <td class="text-right"><span class="badge badge-purple">2,45%</span></td>
+              <td class="text-right"><span class="badge badge-purple">2,16%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 9)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 9)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">BBSE3</span> BB Seguridade Participações S.A.</td><td style="color:var(--muted);font-size:11px;">Insurance</td>
               <td class="text-right money-highlight">R$ 3.432,88</td>
-              <td class="text-right"><span class="badge badge-gold">2,29%</span></td>
+              <td class="text-right"><span class="badge badge-gold">2,03%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 2)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 2)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">PETR4</span> Petróleo Brasileiro S.A. (Petrobras)</td><td style="color:var(--muted);font-size:11px;">Oil &amp; Gas</td>
               <td class="text-right money-highlight">R$ 3.179,33</td>
-              <td class="text-right"><span class="badge badge-gold">2,12%</span></td>
+              <td class="text-right"><span class="badge badge-gold">1,88%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 4)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 4)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">KNCR11</span> FII · 30 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 3.167,70</td>
-              <td class="text-right"><span class="badge badge-purple">2,12%</span></td>
+              <td class="text-right"><span class="badge badge-purple">1,87%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 6)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 6)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2029</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2029</td>
               <td class="text-right money-highlight">R$ 2.387,50</td>
-              <td class="text-right"><span class="badge badge-green">1,60%</span></td>
+              <td class="text-right"><span class="badge badge-green">1,41%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">INTB3</span> Intelbras S.A. Indústria de Telecomunicação Eletrônica Brasileira</td><td style="color:var(--muted);font-size:11px;">Communications &amp; Networking</td>
               <td class="text-right money-highlight">R$ 2.342,31</td>
-              <td class="text-right"><span class="badge badge-gold">1,57%</span></td>
+              <td class="text-right"><span class="badge badge-gold">1,38%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 7)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 7)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro IPCA + com Juros Semestrais 2032</td><td style="color:var(--muted);font-size:11px;">Venc: 15/08/2032</td>
               <td class="text-right money-highlight">R$ 2.308,13</td>
-              <td class="text-right"><span class="badge badge-green">1,54%</span></td>
+              <td class="text-right"><span class="badge badge-green">1,36%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 4)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 4)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2027</td>
               <td class="text-right money-highlight">R$ 2.219,06</td>
-              <td class="text-right"><span class="badge badge-green">1,48%</span></td>
+              <td class="text-right"><span class="badge badge-green">1,31%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 12)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 12)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>Emergencias</td><td style="color:var(--muted);font-size:11px;">Mercado Pago</td>
               <td class="text-right money-highlight">R$ 2.001,82</td>
-              <td class="text-right"><span class="badge badge-cyan">1,34%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">1,18%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">VILG11</span> FII · 19 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 1.931,16</td>
-              <td class="text-right"><span class="badge badge-purple">1,29%</span></td>
+              <td class="text-right"><span class="badge badge-purple">1,14%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 7)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 7)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">ITSA3</span> ITAÚSA S.A.</td><td style="color:var(--muted);font-size:11px;">Banking Services</td>
               <td class="text-right money-highlight">R$ 1.788,90</td>
-              <td class="text-right"><span class="badge badge-gold">1,20%</span></td>
+              <td class="text-right"><span class="badge badge-gold">1,06%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 8)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 8)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB Liq Diaria</td><td style="color:var(--muted);font-size:11px;">Sofisa</td>
               <td class="text-right money-highlight">R$ 1.611,01</td>
-              <td class="text-right"><span class="badge badge-cyan">1,08%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">0,95%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 3)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 3)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2027</td>
               <td class="text-right money-highlight">R$ 1.443,85</td>
-              <td class="text-right"><span class="badge badge-green">0,96%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,85%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fundos', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fundos', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Fundo</span></td>
               <td>Fundo de investimento 1</td><td style="color:var(--muted);font-size:11px;">Fundo de Investimento</td>
               <td class="text-right money-highlight">R$ 1.411,39</td>
-              <td class="text-right"><span class="badge badge-cyan">0,94%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">0,83%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 5)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 5)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2027</td>
               <td class="text-right money-highlight">R$ 1.295,46</td>
-              <td class="text-right"><span class="badge badge-green">0,87%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,77%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 10)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 10)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">VALE3</span> VALE S.A.</td><td style="color:var(--muted);font-size:11px;">Metals &amp; Mining</td>
               <td class="text-right money-highlight">R$ 1.109,00</td>
-              <td class="text-right"><span class="badge badge-gold">0,74%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,65%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 14)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 14)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Educa+ 2032</td><td style="color:var(--muted);font-size:11px;">Venc: </td>
               <td class="text-right money-highlight">R$ 1.070,06</td>
-              <td class="text-right"><span class="badge badge-green">0,72%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,63%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 5)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 5)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">HGCR11</span> FII · 11 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 1.059,41</td>
-              <td class="text-right"><span class="badge badge-purple">0,71%</span></td>
+              <td class="text-right"><span class="badge badge-purple">0,63%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 12)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 12)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Educa+ 2032</td><td style="color:var(--muted);font-size:11px;">Venc: </td>
               <td class="text-right money-highlight">R$ 1.051,52</td>
-              <td class="text-right"><span class="badge badge-green">0,70%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,62%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 9)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 9)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Educa+ 2032</td><td style="color:var(--muted);font-size:11px;">Venc: </td>
               <td class="text-right money-highlight">R$ 1.051,44</td>
-              <td class="text-right"><span class="badge badge-green">0,70%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,62%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 1)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 1)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB</td><td style="color:var(--muted);font-size:11px;">ITAU</td>
               <td class="text-right money-highlight">R$ 1.000,00</td>
-              <td class="text-right"><span class="badge badge-cyan">0,67%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">0,59%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 4)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 4)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">TAEE4</span> Transmissora Aliança de Energia Elétrica S/A</td><td style="color:var(--muted);font-size:11px;">Electrical Utilities &amp; IPPs</td>
               <td class="text-right money-highlight">R$ 910,52</td>
-              <td class="text-right"><span class="badge badge-gold">0,61%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,54%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('criptomoedas', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('criptomoedas', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Cripto</span></td>
               <td><span class="ticker-pill">BTC</span></td><td style="color:var(--muted);font-size:11px;">ITAU</td>
               <td class="text-right money-highlight">R$ 881,38</td>
-              <td class="text-right"><span class="badge badge-orange">0,59%</span></td>
+              <td class="text-right"><span class="badge badge-orange">0,52%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 5)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 5)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">KLBN4</span> KLABIN S.A.</td><td style="color:var(--muted);font-size:11px;">Paper &amp; Forest Products</td>
               <td class="text-right money-highlight">R$ 843,28</td>
-              <td class="text-right"><span class="badge badge-gold">0,56%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,50%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 2)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 2)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2027</td>
               <td class="text-right money-highlight">R$ 721,26</td>
-              <td class="text-right"><span class="badge badge-green">0,48%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,43%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 1)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 1)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2027</td>
               <td class="text-right money-highlight">R$ 719,63</td>
-              <td class="text-right"><span class="badge badge-green">0,48%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,42%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 2)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 2)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">PVBI11</span> FII · 10 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 693,00</td>
-              <td class="text-right"><span class="badge badge-purple">0,46%</span></td>
+              <td class="text-right"><span class="badge badge-purple">0,41%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 17)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 17)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Prefixado 2029</td><td style="color:var(--muted);font-size:11px;">Venc: 01/01/2029</td>
               <td class="text-right money-highlight">R$ 668,63</td>
-              <td class="text-right"><span class="badge badge-green">0,45%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,39%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 1)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 1)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">CSNA3</span> Companhia Siderúrgica Nacional S. A.</td><td style="color:var(--muted);font-size:11px;">Metals &amp; Mining</td>
               <td class="text-right money-highlight">R$ 611,78</td>
-              <td class="text-right"><span class="badge badge-gold">0,41%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,36%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 7)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 7)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">KNCR13</span> FII · 5 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 523,40</td>
-              <td class="text-right"><span class="badge badge-purple">0,35%</span></td>
+              <td class="text-right"><span class="badge badge-purple">0,31%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 6)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 6)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">JNRE11</span> FII · 7 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 474,39</td>
-              <td class="text-right"><span class="badge badge-purple">0,32%</span></td>
+              <td class="text-right"><span class="badge badge-purple">0,28%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 11)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 11)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Educa+ 2032</td><td style="color:var(--muted);font-size:11px;">Venc: </td>
               <td class="text-right money-highlight">R$ 433,12</td>
-              <td class="text-right"><span class="badge badge-green">0,29%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,26%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 3)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 3)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">ALUP4</span> Alupar Investimento S.A.</td><td style="color:var(--muted);font-size:11px;">Electrical Utilities &amp; IPPs</td>
               <td class="text-right money-highlight">R$ 406,60</td>
-              <td class="text-right"><span class="badge badge-gold">0,27%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,24%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Selic 2027</td><td style="color:var(--muted);font-size:11px;">Venc: 01/03/2027</td>
               <td class="text-right money-highlight">R$ 359,44</td>
-              <td class="text-right"><span class="badge badge-green">0,24%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,21%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 10)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 10)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Educa+ 2032</td><td style="color:var(--muted);font-size:11px;">Venc: </td>
               <td class="text-right money-highlight">R$ 306,72</td>
-              <td class="text-right"><span class="badge badge-green">0,20%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,18%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fundos', 1)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fundos', 1)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Fundo</span></td>
               <td>Fundo de investimento 2</td><td style="color:var(--muted);font-size:11px;">Fundo de Investimento</td>
               <td class="text-right money-highlight">R$ 200,42</td>
-              <td class="text-right"><span class="badge badge-cyan">0,13%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">0,12%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('fiis', 1)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('fiis', 1)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">FII</span></td>
               <td><span class="ticker-pill">RBRX11</span> FII · 25 cotas</td><td style="color:var(--muted);font-size:11px;">Imobiliário</td>
               <td class="text-right money-highlight">R$ 198,25</td>
-              <td class="text-right"><span class="badge badge-purple">0,13%</span></td>
+              <td class="text-right"><span class="badge badge-purple">0,12%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('poupanca', 0)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('poupanca', 0)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Poupança</span></td>
               <td>BRADESCO 17</td><td style="color:var(--muted);font-size:11px;">Poupança</td>
               <td class="text-right money-highlight">R$ 191,56</td>
-              <td class="text-right"><span class="badge ">0,13%</span></td>
+              <td class="text-right"><span class="badge ">0,11%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 16)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 16)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro Prefixado 2029</td><td style="color:var(--muted);font-size:11px;">Venc: 01/01/2029</td>
               <td class="text-right money-highlight">R$ 148,25</td>
-              <td class="text-right"><span class="badge badge-green">0,10%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,09%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 6)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 6)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">LWSA3</span> LWSA S/A</td><td style="color:var(--muted);font-size:11px;">Software &amp; IT Services</td>
               <td class="text-right money-highlight">R$ 124,41</td>
-              <td class="text-right"><span class="badge badge-gold">0,08%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,07%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 11)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 11)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
               <td>CDB-Pré-Fixado</td><td style="color:var(--muted);font-size:11px;">Sofisa</td>
               <td class="text-right money-highlight">R$ 119,98</td>
-              <td class="text-right"><span class="badge badge-cyan">0,08%</span></td>
+              <td class="text-right"><span class="badge badge-cyan">0,07%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('tesouro_direto', 8)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('tesouro_direto', 8)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Tesouro Direto</span></td>
               <td>Tesouro IPCA + com Juros Semestrais 2032</td><td style="color:var(--muted);font-size:11px;">Venc: 15/08/2032</td>
               <td class="text-right money-highlight">R$ 87,42</td>
-              <td class="text-right"><span class="badge badge-green">0,06%</span></td>
+              <td class="text-right"><span class="badge badge-green">0,05%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('acoes', 8)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('acoes', 8)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">Ação B3</span></td>
               <td><span class="ticker-pill">SAPR4</span> Companhia de Saneamento do Paraná - Sanepar</td><td style="color:var(--muted);font-size:11px;">Water Utilities</td>
               <td class="text-right money-highlight">R$ 87,10</td>
-              <td class="text-right"><span class="badge badge-gold">0,06%</span></td>
+              <td class="text-right"><span class="badge badge-gold">0,05%</span></td>
             </tr><tr>
               <td style="white-space:nowrap;"><button class="action-btn-mini" onclick="openEditAtivoModal('cdb_cdi', 7)" title="Editar Ativo">✏️</button> <button class="action-btn-mini danger" onclick="confirmDeleteAtivo('cdb_cdi', 7)" title="Excluir Ativo">🗑️</button></td>
               <td><span class="pill pill-muted">CDB / CDI</span></td>
@@ -1615,7 +1627,7 @@ code { font-family: var(--font-mono); }
               <span class="badge badge-green" id="auditStatus">100% Válido</span>
             </div>
             <div class="audit-item"><span>Criptomoedas (E42)</span><strong class="money-highlight" id="audit-cripto">R$ 25.933,66</strong></div>
-            <div class="audit-item"><span>CDB / CDI (P42)</span><strong class="money-highlight" id="audit-cdb">R$ 67.121,96</strong></div>
+            <div class="audit-item"><span>CDB / CDI (P42)</span><strong class="money-highlight" id="audit-cdb">R$ 86.820,57</strong></div>
             <div class="audit-item"><span>Ações B3 (W42)</span><strong class="money-highlight" id="audit-acoes">R$ 14.836,11</strong></div>
             <div class="audit-item"><span>FIIs (AA42)</span><strong class="money-highlight" id="audit-fiis">R$ 11.712,17</strong></div>
             <div class="audit-item"><span>Fundos (AC42)</span><strong class="money-highlight" id="audit-fundos">R$ 1.611,81</strong></div>
@@ -1623,7 +1635,7 @@ code { font-family: var(--font-mono); }
             <div class="audit-item"><span>Poupança (AN42)</span><strong class="money-highlight" id="audit-poupanca">R$ 191,56</strong></div>
             <div class="audit-item" style="border-top:2px solid var(--border-light);margin-top:6px;padding-top:10px;">
               <span><strong>Total Geral (AP42)</strong></span>
-              <span style="color:#facc15;font-size:16px;font-weight:800;" id="audit-total">R$ 149.631,70</span>
+              <span style="color:#facc15;font-size:16px;font-weight:800;" id="audit-total">R$ 169.330,31</span>
             </div>
           </div>
           <div class="audit-card">
@@ -2684,7 +2696,7 @@ code { font-family: var(--font-mono); }
         <section class="kpi-grid">
           <div class="kpi-card patrimonio">
             <div class="kpi-label">Patrimônio Investido<span class="badge badge-gold">Atual</span></div>
-            <div class="kpi-val" id="v360-patrimonio">R$ 149.631,70</div>
+            <div class="kpi-val" id="v360-patrimonio">R$ 169.330,31</div>
             <div class="kpi-sub">7 classes de ativos</div>
           </div>
           <div class="kpi-card saldo">
@@ -2694,7 +2706,7 @@ code { font-family: var(--font-mono); }
           </div>
           <div class="kpi-card receita">
             <div class="kpi-label">Riqueza Total Estimada<span class="badge badge-green2">Inv.+Caixa</span></div>
-            <div class="kpi-val" id="v360-riqueza">R$ 308.454,15</div>
+            <div class="kpi-val" id="v360-riqueza">R$ 328.152,76</div>
             <div class="kpi-sub">Patrimônio + Saldo</div>
           </div>
           <div class="kpi-card media">
@@ -2714,22 +2726,22 @@ code { font-family: var(--font-mono); }
             <div class="section-title" style="font-size:15px;margin-bottom:12px;"><span>💼 Composição do Patrimônio</span></div>
             <div id="v360-alocacao"><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#f59e0b;display:inline-block;"></span>Ações</span>
-          <span><strong>R$ 14.836,11</strong> <span style="color:var(--muted);font-size:11px;">(9,9%)</span></span>
+          <span><strong>R$ 14.836,11</strong> <span style="color:var(--muted);font-size:11px;">(8,8%)</span></span>
         </div><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#a855f7;display:inline-block;"></span>FIIs</span>
-          <span><strong>R$ 11.712,17</strong> <span style="color:var(--muted);font-size:11px;">(7,8%)</span></span>
+          <span><strong>R$ 11.712,17</strong> <span style="color:var(--muted);font-size:11px;">(6,9%)</span></span>
         </div><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#06b6d4;display:inline-block;"></span>CDB / CDI</span>
-          <span><strong>R$ 67.121,96</strong> <span style="color:var(--muted);font-size:11px;">(44,9%)</span></span>
+          <span><strong>R$ 86.820,57</strong> <span style="color:var(--muted);font-size:11px;">(51,3%)</span></span>
         </div><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#10b981;display:inline-block;"></span>Tesouro Direto</span>
-          <span><strong>R$ 28.224,43</strong> <span style="color:var(--muted);font-size:11px;">(18,9%)</span></span>
+          <span><strong>R$ 28.224,43</strong> <span style="color:var(--muted);font-size:11px;">(16,7%)</span></span>
         </div><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#f97316;display:inline-block;"></span>Criptomoedas</span>
-          <span><strong>R$ 25.933,66</strong> <span style="color:var(--muted);font-size:11px;">(17,3%)</span></span>
+          <span><strong>R$ 25.933,66</strong> <span style="color:var(--muted);font-size:11px;">(15,3%)</span></span>
         </div><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#3b82f6;display:inline-block;"></span>Fundos</span>
-          <span><strong>R$ 1.611,81</strong> <span style="color:var(--muted);font-size:11px;">(1,1%)</span></span>
+          <span><strong>R$ 1.611,81</strong> <span style="color:var(--muted);font-size:11px;">(1,0%)</span></span>
         </div><div class="metric-row">
           <span style="display:flex;align-items:center;gap:8px;"><span style="width:10px;height:10px;border-radius:50%;background:#94a3b8;display:inline-block;"></span>Poupança</span>
           <span><strong>R$ 191,56</strong> <span style="color:var(--muted);font-size:11px;">(0,1%)</span></span>
@@ -3050,8 +3062,8 @@ code { font-family: var(--font-mono); }
           <button class="btn" id="tgSyncExtratos" onclick="toggleSyncView('extratos')" title="Mostrar/ocultar extratos">Extratos</button>
           <button class="btn" id="tgSyncFaturas" onclick="toggleSyncView('faturas')" title="Mostrar/ocultar faturas de cartão">Faturas</button>
           <button class="btn" id="tgSyncInvest" onclick="toggleSyncView('invest')" title="Mostrar/ocultar investimentos">Investimentos</button>
-          <button class="btn" id="tgSyncCripto" onclick="toggleSyncView('cripto')" title="Mostrar/ocultar cripto">Cripto</button>
-          <button class="btn primary" id="tgSyncMuse" onclick="toggleSyncView('muse')" title="Mostrar/ocultar Muse">Muse</button>
+          <button class="btn primary" id="tgSyncCripto" onclick="toggleSyncView('cripto')" title="Mostrar/ocultar cripto">Cripto</button>
+          <button class="btn" id="tgSyncMuse" onclick="toggleSyncView('muse')" title="Mostrar/ocultar Muse">Muse</button>
           <button class="btn" id="tgSyncFluxo" onclick="toggleSyncView('fluxo')" title="Mostrar/ocultar nuvem">Nuvem</button>
         </div></header>
         <div class="sync-section" data-sec="extratos" style="display: none;">💵 Extratos</div>
@@ -3176,8 +3188,8 @@ code { font-family: var(--font-mono); }
         </section>
         <div id="resgSyncResult" style="display:none;"></div>
         </div>
-        <div class="sync-section" data-sec="cripto" style="display: none;">₿ Criptomoedas</div>
-        <div class="sync-group" style="display: none;">
+        <div class="sync-section" data-sec="cripto">₿ Criptomoedas</div>
+        <div class="sync-group">
           <div class="sync-group-title">₿ Criptomoeda — dashboard</div>
         <div id="uploadBannerCripto" class="upload-banner" style="display: flex;">
           <span id="uploadBannerMsgCripto">🔍 <strong>auto-sync 07/12/2026, 17:08:59</strong>: 4 local(is) — revise e confirme abaixo</span>
@@ -3213,10 +3225,10 @@ code { font-family: var(--font-mono); }
             <div id="criptoAutoStatus" style="font-size:11px;color:var(--muted);margin-top:6px;">📡 Publicado em 07/12/2026, 17:08:59</div>
           </div>
         </section>
-        <div id="criptoSyncResult" style="display: block;"><div class="upload-card" style="margin-top:0;"><div class="upload-text" style="width:100%;"><h3>₿ Posições BTC por local <span style="color:var(--muted);font-weight:400;">(auto-sync 07/12/2026, 17:08:59)</span></h3><p>4 local(is) • cotação R$ 255.445,00</p><div style="max-height:220px;overflow:auto;margin:6px 0;"><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>BLUEWALLET</strong> <span style="color:var(--muted);">(atualiza BLUEWALLET)</span><br><span style="color:var(--muted);">dashboard: 0.05073883 BTC • app: 0.05073883 BTC</span></span><strong>R$ 12.960,98</strong></div><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>99Pay</strong> <span style="color:var(--muted);">(atualiza 99Pay)</span><br><span style="color:var(--muted);">dashboard: 0.02802596 BTC • app: 0.02802596 BTC</span></span><strong>R$ 7.159,09</strong></div><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>COINBASE</strong> <span style="color:var(--muted);">(atualiza COINBASE)</span><br><span style="color:var(--muted);">dashboard: 0.01917756 BTC • app: 0.01917756 BTC</span></span><strong>R$ 4.898,81</strong></div><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>ITAU</strong> <span style="color:var(--muted);">(atualiza ITAU)</span><br><span style="color:var(--muted);">dashboard: 0.00344577 BTC • app: 0.00344577 BTC</span></span><strong>R$ 880,20</strong></div></div><div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;"><button class="btn green" onclick="confirmarCriptoSync()">⬇️ Aplicar frações na Carteira</button><button class="btn" onclick="cancelarCriptoSync()">Descartar</button></div></div></div></div>
+        <div id="criptoSyncResult" style="display: block;"><div class="upload-card" style="margin-top:0;"><div class="upload-text" style="width:100%;"><h3>₿ Posições BTC por local <span style="color:var(--muted);font-weight:400;">(auto-sync 07/12/2026, 17:08:59)</span></h3><p>4 local(is) • cotação R$ 255.786,00</p><div style="max-height:220px;overflow:auto;margin:6px 0;"><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>BLUEWALLET</strong> <span style="color:var(--muted);">(atualiza BLUEWALLET)</span><br><span style="color:var(--muted);">dashboard: 0.05073883 BTC • app: 0.05073883 BTC</span></span><strong>R$ 12.978,28</strong></div><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>99Pay</strong> <span style="color:var(--muted);">(atualiza 99Pay)</span><br><span style="color:var(--muted);">dashboard: 0.02802596 BTC • app: 0.02802596 BTC</span></span><strong>R$ 7.168,65</strong></div><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>COINBASE</strong> <span style="color:var(--muted);">(atualiza COINBASE)</span><br><span style="color:var(--muted);">dashboard: 0.01917756 BTC • app: 0.01917756 BTC</span></span><strong>R$ 4.905,35</strong></div><div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span><strong>ITAU</strong> <span style="color:var(--muted);">(atualiza ITAU)</span><br><span style="color:var(--muted);">dashboard: 0.00344577 BTC • app: 0.00344577 BTC</span></span><strong>R$ 881,38</strong></div></div><div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;"><button class="btn green" onclick="confirmarCriptoSync()">⬇️ Aplicar frações na Carteira</button><button class="btn" onclick="cancelarCriptoSync()">Descartar</button></div></div></div></div>
         </div>
-        <div class="sync-section" data-sec="muse" style="">🤖 Muse</div>
-        <div class="sync-group" style="">
+        <div class="sync-section" data-sec="muse" style="display: none;">🤖 Muse</div>
+        <div class="sync-group" style="display: none;">
           <div class="sync-group-title">🤖 Assistente (Muse) — importar só lançamentos novos</div>
         <div id="uploadBannerMuse" class="upload-banner" style="display:none;">
           <span id="uploadBannerMsgMuse"></span>
@@ -3227,7 +3239,7 @@ code { font-family: var(--font-mono); }
             <div class="upload-icon">🤖</div>
             <div class="upload-text">
               <h3>Importar lançamentos novos e baixas do JSON do Muse</h3>
-              <p>Selecione o JSON que o Muse gerou/editou (a partir de um backup seu) — entram <strong>lançamentos com id novo</strong> e <strong>baixas de mesmo id</strong> (provisionado → realizado, com valor/conta/descrição iguais — só status, data e vencimento mudam); o restante já está na base é ignorado e divergências de mesmo id são apenas listadas, nunca sobrescritas</p>
+              <p>Selecione o JSON que o Muse gerou/editou (a partir de um backup seu) — entram <strong>lançamentos com id novo</strong> e <strong>baixas de mesmo id</strong> (provisionado → realizado, com valor/conta/descrição iguais — só status, data e vencimento mudam); o restante já está na base é ignorado e divergências de mesmo id são apenas listadas, nunca sobrescritas; aplicações/resgates de ativo que vierem no JSON podem movimentar a Carteira junto — a prévia mostra a ação proposta e você marca/desmarca antes de confirmar</p>
               <div style="font-size:10px;margin-top:3px;color:var(--green);">Prévia antes de entrar • anti-duplicidade por id + descrição/valor/data/conta • ↩️ desfazer depois • não precisa restaurar o backup inteiro</div>
             </div>
           </div>
@@ -3341,7 +3353,7 @@ code { font-family: var(--font-mono); }
               <label style="font-size:11px;color:var(--muted);display:flex;gap:5px;align-items:center;cursor:pointer;"><input type="checkbox" id="ghRemember"> lembrar token neste aparelho</label>
             </div>
             <div id="ghPublishMsg" style="font-size:11px;color:var(--muted);margin-top:8px;">Gerando arquivo único…</div>
-            <div id="ghLastPub" style="font-size:11px;color:var(--muted);margin-top:4px;">🕒 Última publicação neste aparelho: <strong>versão 2026.12.18b</strong> em 18/12/2026, 13:53:07 → <code>MARCIOLUIS2907/Finance</code></div>
+            <div id="ghLastPub" style="font-size:11px;color:var(--muted);margin-top:4px;">🕒 Última publicação neste aparelho: <strong>versão 2026.12.22</strong> em 21/12/2026, 21:57:26 → <code>MARCIOLUIS2907/Finance</code></div>
           </div>
         </div>
       </div>
@@ -7114,6 +7126,15 @@ function renderFCKPIs(fcData) {
         }
       });
       try { localStorage.removeItem('fin_import_undo'); } catch (e) {}
+      try {
+        const invU = JSON.parse(localStorage.getItem('fin_inv_undo_muse') || 'null');
+        if (invU && (J.banner || '') === 'muse' && invU.cdb_cdi) {
+          currentInv.cdb_cdi = invU.cdb_cdi;
+          localStorage.removeItem('fin_inv_undo_muse');
+          try { recalcularMetricasInv(); } catch (e2) {}
+          try { renderInvTable(); } catch (e2) {}
+        }
+      } catch (e) {}
       try { recalcularMetricasFC(); } catch (e) {}
       try { initFCUI(); } catch (e) {}
       try { saveLocal(); saveUnified(); } catch (e) {}
@@ -7202,6 +7223,60 @@ function renderFCKPIs(fcData) {
       if (String(a.fatura || '') !== String(b.fatura || '')) return false;
       return true;
     }
+    function museInstCanon(meio) {
+      const mapa = { 'mercado pago': 'Mercado Pago', 'sofisa': 'Sofisa', 'picpay': 'PICPAY', 'itau': 'ITAU', 'nubank': 'Nubank', 'pagbank': 'PagBank', 'c6': 'C6', 'inter': 'Inter' };
+      const k = museNormKey(meio);
+      return mapa[k] || String(meio || '').trim();
+    }
+    // Detecta (nos lançamentos NOVOS do JSON) aplicação/resgate de ativo p/ movimentar a Carteira
+    // junto na prévia. Conservador: sem match único claro vira "manual" (só lista, não mexe).
+    function museAtivoMovimento(l) {
+      const desc = String(l.descricao || '');
+      const txt = desc + ' ' + String(l.categoria || '');
+      if (!/cdb|lci|cofrinho|mercado livre/i.test(txt) && !/resgate/i.test(desc)) return null;
+      const valor = +l.valor || 0; if (!(valor > 0)) return null;
+      const posList = (typeof currentInv !== 'undefined' && currentInv.cdb_cdi) || [];
+      const vencTxt = String(l.vencimento || '') || ((desc.match(/\d{2}\/\d{2}\/\d{4}/) || [])[0] || '');
+      const base = { id: l.id, desc: desc, valor: valor, data: l.data || '', meio: l.meio || '' };
+      // ── RESGATE (Entrada) ──
+      if (String(l.natureza || '') === 'Entrada' && /resgate/i.test(desc)) {
+        const dResg = l.data ? parseDay(l.data) : null;
+        const cand = posList.map((p, idx) => ({ p: p, idx: idx })).filter(x => {
+          const inst = museNormKey(x.p.instituicao || '');
+          if (!inst || museNormKey(desc + ' ' + String(l.meio || '')).indexOf(inst) < 0) return false;
+          const pv = x.p.vencimento ? parseDay(x.p.vencimento) : null;
+          const prox = (pv && dResg) ? Math.abs(dayDiff(pv, dResg)) <= 90 : false;
+          const vencEq = !!(x.p.vencimento && vencTxt && String(x.p.vencimento) === vencTxt);
+          return prox || vencEq;
+        });
+        const rot = x => String(x.p.instituicao || '') + ' ' + String(x.p.ativo || '') + ' (aplicado ' + fmt(x.p.aplicado || 0) + ', venc. ' + (x.p.vencimento || '—') + ')';
+        const totais = cand.filter(x => valor >= (+x.p.aplicado || 0) * 0.98);
+        if (totais.length === 1) return Object.assign(base, { tipo: 'resgate', acao: 'encerrar', idx: totais[0].idx, posLabel: rot(totais[0]) });
+        if (totais.length > 1) return Object.assign(base, { tipo: 'resgate', acao: 'manual', posLabel: totais.map(rot).join(' • ') });
+        const parciais = cand.filter(x => valor < (+x.p.aplicado || 0));
+        if (parciais.length === 1) return Object.assign(base, { tipo: 'resgate', acao: 'abater', idx: parciais[0].idx, posLabel: rot(parciais[0]) });
+        return Object.assign(base, { tipo: 'resgate', acao: 'manual', posLabel: 'nenhuma posição localizada' });
+      }
+      // ── APLICAÇÃO (Saída de Investimento) ──
+      if (String(l.natureza || '') === 'Saída' && (String(l.tipo || '') === 'Investimento' || /aplica[cç][aã]o/i.test(desc) || /cofrinho/i.test(desc))) {
+        const rot = x => String(x.p.instituicao || '') + ' ' + String(x.p.ativo || '') + ' (aplicado ' + fmt(x.p.aplicado || 0) + ', venc. ' + (x.p.vencimento || '—') + ')';
+        const matches = posList.map((p, idx) => ({ p: p, idx: idx })).filter(x => {
+          if (!vencTxt || String(x.p.vencimento || '') !== vencTxt) return false;
+          const ativoOk = museNormKey(x.p.ativo || '') && museNormKey(desc).indexOf(museNormKey(x.p.ativo)) >= 0;
+          const inst = museNormKey(x.p.instituicao || '');
+          const instOk = inst && museNormKey(desc + ' ' + String(l.meio || '') + ' ' + String(l.subcategoria || '')).indexOf(inst) >= 0;
+          return ativoOk || instOk;
+        });
+        if (matches.length === 1) return Object.assign(base, { tipo: 'aplicacao', acao: 'somar', idx: matches[0].idx, posLabel: rot(matches[0]) });
+        if (matches.length > 1) return Object.assign(base, { tipo: 'aplicacao', acao: 'manual', posLabel: matches.map(rot).join(' • ') });
+        const taxaM = desc.match(/(\d{1,3}(?:[.,]\d{1,2})?\s*%\s*CDI(?:\s*\d{1,3}\s*dias depois\s*\d+(?:[.,]\d{1,2})?%)?)/i) || desc.match(/(\d{1,3}(?:[.,]\d{1,2})?\s*%\s*a\.a\.)/i);
+        let ativo = desc.replace(/^Aplica[cç][aã]o\s+/i, '').replace(/\s*-\s*vencimento.*$/i, '');
+        if (taxaM) ativo = ativo.replace(taxaM[0], '');
+        ativo = ativo.replace(/\s{2,}/g, ' ').trim() || 'CDB';
+        return Object.assign(base, { tipo: 'aplicacao', acao: 'criar', nova: { instituicao: museInstCanon(l.meio || l.subcategoria || ''), ativo: ativo, tipo: '', taxa: taxaM ? taxaM[1].replace(/\s+/g, ' ').trim() : '', aplicacao: l.data || '', vencimento: vencTxt, aplicado: valor, valor: valor } });
+      }
+      return null;
+    }
     async function processMuseFile(file) {
       revelarSecSync('muse');
       let j = null;
@@ -7246,7 +7321,9 @@ function renderFCKPIs(fcData) {
         if (!l.fonte) l.fonte = 'Muse (JSON)';
         novos.push(l);
       }
-      musePendente = { fileName: file.name, novos: novos, possDup: possDup, iguais: iguais, diverg: diverg, baixas: baixas };
+      const ativoMovs = [];
+      novos.forEach(l => { try { const mv = museAtivoMovimento(l); if (mv) ativoMovs.push(mv); } catch (e) {} });
+      musePendente = { fileName: file.name, novos: novos, possDup: possDup, iguais: iguais, diverg: diverg, baixas: baixas, ativoMovs: ativoMovs };
       mostrarPreviewMuse();
     }
     function mostrarPreviewMuse() {
@@ -7256,12 +7333,23 @@ function renderFCKPIs(fcData) {
       const rowN = l => '<div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span>' + esc(l.data) + ' • ' + esc(l.descricao) + '<br><span style="color:var(--muted);">' + esc(l.pilar || '') + ' / ' + esc(l.categoria || '') + (l.subcategoria ? ' / ' + esc(l.subcategoria) : '') + ' • ' + esc(l.meio || '') + ' • ' + esc(l.status || '') + '</span></span><strong>' + fmt(l.valor) + '</strong></div>';
       const rowD = d => '<div style="font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span>#' + esc(String(d.muse.id)) + ' • ' + esc(d.muse.descricao) + ' — <span style="color:var(--muted);">' + esc(d.diffs.join('; ')) + '</span></span></div>';
       const rowB = b => { const mud = []; if (String(b.exist.data || '') !== String(b.muse.data || '')) mud.push('data ' + esc(b.exist.data || '—') + ' → ' + esc(b.muse.data || '—')); if (String(b.exist.vencimento || '') !== String(b.muse.vencimento || '')) mud.push('venc. ' + esc(b.exist.vencimento || '—') + ' → ' + esc(b.muse.vencimento || '—')); return '<div style="display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span>#' + esc(String(b.muse.id)) + ' • ' + esc(b.muse.descricao) + '<br><span style="color:var(--muted);">provisionado → realizado' + (mud.length ? ' • ' + mud.join(' • ') : ' • só o status muda') + ' • ' + esc(b.muse.meio || '') + '</span></span><strong>' + fmt(b.muse.valor) + '</strong></div>'; };
+      const rowA = (mv, i) => {
+        let acaoTxt = '';
+        if (mv.acao === 'criar') acaoTxt = 'criar posição: <strong>' + esc(mv.nova.instituicao) + ' · ' + esc(mv.nova.ativo) + '</strong> ' + esc(mv.nova.taxa) + ' • venc. ' + esc(mv.nova.vencimento || '—');
+        else if (mv.acao === 'somar') acaoTxt = 'somar aporte na posição <strong>' + esc(mv.posLabel) + '</strong>';
+        else if (mv.acao === 'encerrar') acaoTxt = 'encerrar posição <strong>' + esc(mv.posLabel) + '</strong> (lançamento fica no Fluxo)';
+        else if (mv.acao === 'abater') acaoTxt = 'abater resgate parcial da posição <strong>' + esc(mv.posLabel) + '</strong> (confira rendimento/IR)';
+        else acaoTxt = '⚠️ conferir manual na Carteira — ' + esc(mv.posLabel || '');
+        const chk = mv.acao === 'manual' ? '' : '<input type="checkbox" id="museAtivoChk_' + i + '" checked style="margin-right:6px;">';
+        return '<div style="font-size:11px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.06);"><label style="cursor:pointer;">' + chk + '<span>#' + esc(String(mv.id)) + ' • ' + esc(mv.desc) + ' — <strong>' + fmt(mv.valor) + '</strong></span></label><br><span style="color:var(--muted);margin-left:22px;">' + acaoTxt + '</span></div>';
+      };
       if (el) {
         el.innerHTML = '<div class="upload-card" style="margin-top:0;"><div class="upload-text" style="width:100%;">'
           + '<h3>🔍 Prévia: ' + esc(P.fileName) + ' (JSON do Muse)</h3>'
           + '<p>🆕 <strong>' + P.novos.length + ' novo(s)</strong> para importar • ⬇️ <strong>' + (P.baixas || []).length + ' baixa(s)</strong> (mesmo id, provisionado → realizado) • ✅ <strong>' + P.iguais.length + ' igual(is)</strong> (já estão na base — ignorados) • ⚠️ <strong>' + P.possDup.length + ' possível(is) duplicado(s)</strong> (fora) • 🔀 <strong>' + P.diverg.length + ' divergência(s)</strong> de mesmo id (fora — nada é sobrescrito)</p>'
           + (P.novos.length ? '<div style="max-height:220px;overflow:auto;margin:6px 0;">' + P.novos.slice(0, 60).map(rowN).join('') + (P.novos.length > 60 ? '<div style="font-size:11px;color:var(--muted);">+ ' + (P.novos.length - 60) + '…</div>' : '') + '</div>' : ((P.baixas || []).length ? '' : '<p><strong>Nada novo para importar</strong> — tudo que veio no JSON já está na base (ou foi barrado como possível duplicado/divergência). Nenhuma alteração feita.</p>'))
           + ((P.baixas || []).length ? '<div style="font-size:11px;color:var(--muted);margin-top:6px;">Baixas (provisionado → realizado no mesmo id; valor/conta/descrição iguais):</div><div style="max-height:140px;overflow:auto;margin:6px 0;">' + P.baixas.slice(0, 20).map(rowB).join('') + (P.baixas.length > 20 ? '<div style="font-size:11px;color:var(--muted);">+ ' + (P.baixas.length - 20) + '…</div>' : '') + '</div>' : '')
+          + ((P.ativoMovs || []).length ? '<div style="font-size:11px;color:var(--muted);margin-top:6px;">🏦 Movimentações de ativo detectadas — desmarque o que NÃO deve mexer na Carteira:</div><div style="max-height:160px;overflow:auto;margin:6px 0;">' + P.ativoMovs.map(rowA).join('') + '</div>' : '')
           + (P.possDup.length ? '<div style="font-size:11px;color:var(--muted);margin-top:6px;">Pulados por possível duplicidade:</div><div style="max-height:120px;overflow:auto;margin:6px 0;">' + P.possDup.slice(0, 15).map(d => '<div style="font-size:11px;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.06);"><span>#' + esc(String(d.l.id)) + ' • ' + esc(d.l.descricao) + ' (' + fmt(d.l.valor) + ') — <span style="color:var(--muted);">' + esc(d.motivo) + '</span></span></div>').join('') + '</div>' : '')
           + (P.diverg.length ? '<div style="font-size:11px;color:var(--muted);margin-top:6px;">Divergências (mesmo id, campos diferentes — não serão sobrescritas):</div><div style="max-height:120px;overflow:auto;margin:6px 0;">' + P.diverg.slice(0, 15).map(rowD).join('') + '</div>' : '')
           + '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">'
@@ -7279,7 +7367,8 @@ function renderFCKPIs(fcData) {
     }
     function confirmarImportMuse() {
       const P = musePendente; if (!P || (!P.novos.length && !(P.baixas || []).length)) return;
-      const rotulo = 'Muse — ' + P.novos.length + ' novo(s)' + ((P.baixas || []).length ? ' + ' + P.baixas.length + ' baixa(s)' : '');
+      const movsSel = (P.ativoMovs || []).map((mv, i) => { const c = document.getElementById('museAtivoChk_' + i); return (c && c.checked && mv.acao !== 'manual') ? mv : null; }).filter(Boolean);
+      const rotulo = 'Muse — ' + P.novos.length + ' novo(s)' + ((P.baixas || []).length ? ' + ' + P.baixas.length + ' baixa(s)' : '') + (movsSel.length ? ' + ' + movsSel.length + ' mov. ativo(s)' : '');
       impJBegin(rotulo, 'muse');
       P.novos.forEach(l => { impJAdd(l.id); currentFC.lancamentos.push(l); });
       (P.baixas || []).forEach(b => {
@@ -7291,15 +7380,24 @@ function renderFCKPIs(fcData) {
         if (b.muse.fonte) alvo.fonte = b.muse.fonte;
         alvo.baixadoEm = b.muse.baixadoEm || new Date().toLocaleString('pt-BR');
       });
+      if (movsSel.length) {
+        try { localStorage.setItem('fin_inv_undo_muse', JSON.stringify({ at: new Date().toLocaleString('pt-BR'), cdb_cdi: (currentInv.cdb_cdi || []).map(p => Object.assign({}, p)) })); } catch (e) {}
+        movsSel.filter(m => m.acao === 'somar').forEach(m => { const p = (currentInv.cdb_cdi || [])[m.idx]; if (p) { p.aplicado = Math.round(((+p.aplicado || 0) + m.valor) * 100) / 100; p.valor = Math.round(((+p.valor || 0) + m.valor) * 100) / 100; } });
+        movsSel.filter(m => m.acao === 'abater').forEach(m => { const p = (currentInv.cdb_cdi || [])[m.idx]; if (p) { const princ = Math.min(m.valor, +p.aplicado || 0); p.aplicado = Math.max(0, Math.round(((+p.aplicado || 0) - princ) * 100) / 100); p.valor = Math.max(0, Math.round(((+p.valor || 0) - m.valor) * 100) / 100); } });
+        movsSel.filter(m => m.acao === 'criar').forEach(m => { currentInv.cdb_cdi.push(Object.assign({}, m.nova)); });
+        movsSel.filter(m => m.acao === 'encerrar').sort((a, b) => b.idx - a.idx).forEach(m => { if (currentInv.cdb_cdi[m.idx]) currentInv.cdb_cdi.splice(m.idx, 1); });
+      }
       musePendente = null;
       const e = document.getElementById('museSyncResult'); if (e) e.style.display = 'none';
       try { recalcularMetricasFC(); } catch (err) {}
       try { initFCUI(); } catch (err) {}
       try { renderAccounts(); } catch (err) {}
       try { renderDue(); } catch (err) {}
+      try { recalcularMetricasInv(); } catch (err) {}
+      try { renderInvTable(); } catch (err) {}
       try { saveLocal(); saveUnified(); } catch (err) {}
       const undoBtn = impJCommit();
-      showMuseBanner('✅ <strong>' + esc(P.fileName) + '</strong>: <strong>' + P.novos.length + ' lançamento(s) novo(s) importado(s)</strong>' + ((P.baixas || []).length ? ' + <strong>' + P.baixas.length + ' baixa(s)</strong> (provisionado → realizado)' : '') + ' — sem duplicar e sem sobrescrever divergências.' + undoBtn);
+      showMuseBanner('✅ <strong>' + esc(P.fileName) + '</strong>: <strong>' + P.novos.length + ' lançamento(s) novo(s) importado(s)</strong>' + ((P.baixas || []).length ? ' + <strong>' + P.baixas.length + ' baixa(s)</strong> (provisionado → realizado)' : '') + ' — sem duplicar e sem sobrescrever divergências.' + (movsSel.length ? ' 🏦 <strong>' + movsSel.length + ' movimentação(ões) de ativo</strong> aplicada(s) na Carteira.' : '') + undoBtn);
     }
     function importarOFX(text, fileName) {
       const usadosReal = new Set();
@@ -8590,7 +8688,7 @@ function parseCriptoBackup(data) {
       if (pre && !pre.textContent) pre.textContent = SNIPPET_PONTE;
     }
         // UNIFICADO (du03t7rwmd): orcamentos, metas, contas, provisionado, kv, cotacoes
-    const APP_VERSION = "2026.12.22";
+    const APP_VERSION = "2026.12.22b";
     const DEFAULT_PILARES = ["Alimentação","Habitação","Saúde e Bem-estar","Transporte","Lazer e Entretenimento","Tecnologia e Serviços","Educação","Proteção e Finanças","Compras Pessoais","Receitas","Outros"];
     const DEFAULT_SUBCATS = [];
     const DEFAULT_CATS = [];
